@@ -1,0 +1,180 @@
+Last login: Fri Apr 17 12:11:56 on console
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+==> Checking for `sudo` access (which may request your password)...
+Password:
+Sorry, try again.
+Password:
+Sorry, try again.
+Password:
+==> This script will install:
+/opt/homebrew/bin/brew
+/opt/homebrew/share/doc/homebrew
+/opt/homebrew/share/man/man1/brew.1
+/opt/homebrew/share/zsh/site-functions/_brew
+/opt/homebrew/etc/bash_completion.d/brew
+/opt/homebrew
+/etc/paths.d/homebrew
+==> The following new directories will be created:
+/opt/homebrew/bin
+/opt/homebrew/etc
+/opt/homebrew/include
+/opt/homebrew/lib
+/opt/homebrew/sbin
+/opt/homebrew/share
+/opt/homebrew/var
+/opt/homebrew/opt
+/opt/homebrew/share/zsh
+/opt/homebrew/share/zsh/site-functions
+/opt/homebrew/var/homebrew
+/opt/homebrew/var/homebrew/linked
+/opt/homebrew/Cellar
+/opt/homebrew/Caskroom
+/opt/homebrew/Frameworks
+==> The Xcode Command Line Tools will be installed.
+
+Press RETURN/ENTER to continue or any other key to abort:
+==> /usr/bin/sudo /usr/bin/install -d -o root -g wheel -m 0755 /opt/homebrew
+==> /usr/bin/sudo /bin/mkdir -p /opt/homebrew/bin /opt/homebrew/etc /opt/homebrew/include /opt/homebrew/lib /opt/homebrew/sbin /opt/homebrew/share /opt/homebrew/var /opt/homebrew/opt /opt/homebrew/share/zsh /opt/homebrew/share/zsh/site-functions /opt/homebrew/var/homebrew /opt/homebrew/var/homebrew/linked /opt/homebrew/Cellar /opt/homebrew/Caskroom /opt/homebrew/Frameworks
+==> /usr/bin/sudo /bin/chmod ug=rwx /opt/homebrew/bin /opt/homebrew/etc /opt/homebrew/include /opt/homebrew/lib /opt/homebrew/sbin /opt/homebrew/share /opt/homebrew/var /opt/homebrew/opt /opt/homebrew/share/zsh /opt/homebrew/share/zsh/site-functions /opt/homebrew/var/homebrew /opt/homebrew/var/homebrew/linked /opt/homebrew/Cellar /opt/homebrew/Caskroom /opt/homebrew/Frameworks
+==> /usr/bin/sudo /bin/chmod go-w /opt/homebrew/share/zsh /opt/homebrew/share/zsh/site-functions
+==> /usr/bin/sudo /usr/sbin/chown ireneuszszerszen /opt/homebrew/bin /opt/homebrew/etc /opt/homebrew/include /opt/homebrew/lib /opt/homebrew/sbin /opt/homebrew/share /opt/homebrew/var /opt/homebrew/opt /opt/homebrew/share/zsh /opt/homebrew/share/zsh/site-functions /opt/homebrew/var/homebrew /opt/homebrew/var/homebrew/linked /opt/homebrew/Cellar /opt/homebrew/Caskroom /opt/homebrew/Frameworks
+==> /usr/bin/sudo /usr/bin/chgrp admin /opt/homebrew/bin /opt/homebrew/etc /opt/homebrew/include /opt/homebrew/lib /opt/homebrew/sbin /opt/homebrew/share /opt/homebrew/var /opt/homebrew/opt /opt/homebrew/share/zsh /opt/homebrew/share/zsh/site-functions /opt/homebrew/var/homebrew /opt/homebrew/var/homebrew/linked /opt/homebrew/Cellar /opt/homebrew/Caskroom /opt/homebrew/Frameworks
+==> /usr/bin/sudo /usr/sbin/chown -R ireneuszszerszen:admin /opt/homebrew
+==> Searching online for the Command Line Tools
+==> /usr/bin/sudo /usr/bin/touch /tmp/.com.apple.dt.CommandLineTools.installondemand.in-progress
+==> Installing Command Line Tools for Xcode 26.4-26.4.1
+==> /usr/bin/sudo /usr/sbin/softwareupdate -i Command\ Line\ Tools\ for\ Xcode\ 26.4-26.4.1
+Software Update Tool
+
+Finding available software
+
+Downloading Command Line Tools for Xcode 26.4
+Downloaded Command Line Tools for Xcode 26.4
+Installing Command Line Tools for Xcode 26.4
+Done with Command Line Tools for Xcode 26.4
+Done.
+==> /usr/bin/sudo /usr/bin/xcode-select --switch /Library/Developer/CommandLineTools
+==> /usr/bin/sudo /bin/rm -f /tmp/.com.apple.dt.CommandLineTools.installondemand.in-progress
+==> Downloading and installing Homebrew...
+remote: Enumerating objects: 329991, done.
+remote: Counting objects: 100% (761/761), done.
+remote: Compressing objects: 100% (336/336), done.
+remote: Total 329991 (delta 598), reused 471 (delta 425), pack-reused 329230 (from 4)
+remote: Enumerating objects: 55, done.
+remote: Counting objects: 100% (33/33), done.
+remote: Total 55 (delta 33), reused 33 (delta 33), pack-reused 22 (from 1)
+==> /usr/bin/sudo /bin/mkdir -p /etc/paths.d
+==> /usr/bin/sudo tee /etc/paths.d/homebrew
+/opt/homebrew/bin
+==> /usr/bin/sudo /usr/sbin/chown root:wheel /etc/paths.d/homebrew
+==> /usr/bin/sudo /bin/chmod a+r /etc/paths.d/homebrew
+==> Updating Homebrew...
+==> Downloading https://ghcr.io/v2/homebrew/core/portable-ruby/blobs/sha256:f41c72b891c40623f9d5cd2135f58a1b8a5c014ae04149888289409316276c72
+################################################################################################################# 100.0%
+==> Pouring portable-ruby-4.0.2_1.arm64_big_sur.bottle.tar.gz
+==> Installation successful!
+
+==> Homebrew has enabled anonymous aggregate formulae and cask analytics.
+Read the analytics documentation (and how to opt-out) here:
+  https://docs.brew.sh/Analytics
+No analytics data has been sent yet (nor will any be during this install run).
+
+==> Homebrew is run entirely by unpaid volunteers. Please consider donating:
+  https://github.com/Homebrew/brew#donations
+
+==> Next steps:
+- Run these commands in your terminal to add Homebrew to your PATH:
+    echo >> /Users/ireneuszszerszen/.zprofile
+    echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> /Users/ireneuszszerszen/.zprofile
+    eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+- Run brew help to get started
+- Further documentation:
+    https://docs.brew.sh
+
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % eval "$(/opt/homebrew/bin/brew shellenv)"
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % brew install python
+==> Fetching downloads for: python@3.14
+✔︎ Bottle Manifest python@3.14 (3.14.4)                                                       Downloaded   31.4KB/ 31.4KB
+✔︎ Bottle Manifest ca-certificates (2026-03-19)                                               Downloaded    2.0KB/  2.0KB
+✔︎ Bottle Manifest mpdecimal (4.0.1)                                                          Downloaded   11.9KB/ 11.9KB
+✔︎ Bottle Manifest openssl@3 (3.6.2)                                                          Downloaded   12.0KB/ 12.0KB
+✔︎ Bottle Manifest readline (8.3.3)                                                           Downloaded   10.0KB/ 10.0KB
+✔︎ Bottle Manifest sqlite (3.53.0)                                                            Downloaded   11.8KB/ 11.8KB
+✔︎ Bottle Manifest xz (5.8.3)                                                                 Downloaded   11.8KB/ 11.8KB
+✔︎ Bottle Manifest lz4 (1.10.0)                                                               Downloaded   13.8KB/ 13.8KB
+✔︎ Bottle Manifest zstd (1.5.7_1)                                                             Downloaded   13.2KB/ 13.2KB
+✔︎ Bottle mpdecimal (4.0.1)                                                                   Downloaded  186.2KB/186.2KB
+✔︎ Bottle ca-certificates (2026-03-19)                                                        Downloaded  132.4KB/132.4KB
+✔︎ Bottle lz4 (1.10.0)                                                                        Downloaded  279.7KB/279.7KB
+✔︎ Bottle readline (8.3.3)                                                                    Downloaded  757.9KB/757.9KB
+✔︎ Bottle xz (5.8.3)                                                                          Downloaded  770.8KB/770.8KB
+✔︎ Bottle zstd (1.5.7_1)                                                                      Downloaded  793.6KB/793.6KB
+✔︎ Bottle sqlite (3.53.0)                                                                     Downloaded    2.4MB/  2.4MB
+✔︎ Bottle python@3.14 (3.14.4)                                                                Downloaded   19.1MB/ 19.1MB
+✔︎ Bottle openssl@3 (3.6.2)                                                                   Downloaded   10.9MB/ 10.9MB
+==> Installing dependencies for python@3.14: mpdecimal, ca-certificates, openssl@3, readline, sqlite, xz, lz4 and zstd
+==> Installing python@3.14 dependency: mpdecimal
+==> Pouring mpdecimal--4.0.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/mpdecimal/4.0.1: 22 files, 660.9KB
+==> Installing python@3.14 dependency: ca-certificates
+==> Pouring ca-certificates--2026-03-19.all.bottle.tar.gz
+==> Regenerating CA certificate bundle from keychain, this may take a while...
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-03-19: 4 files, 237.5KB
+==> Installing python@3.14 dependency: openssl@3
+==> Pouring openssl@3--3.6.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@3/3.6.2: 7,627 files, 37.6MB
+==> Installing python@3.14 dependency: readline
+==> Pouring readline--8.3.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/readline/8.3.3: 56 files, 2.7MB
+==> Installing python@3.14 dependency: sqlite
+==> Pouring sqlite--3.53.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/sqlite/3.53.0: 13 files, 5.3MB
+==> Installing python@3.14 dependency: xz
+==> Pouring xz--5.8.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/xz/5.8.3: 96 files, 2.7MB
+==> Installing python@3.14 dependency: lz4
+==> Pouring lz4--1.10.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/lz4/1.10.0: 24 files, 768.9KB
+==> Installing python@3.14 dependency: zstd
+==> Pouring zstd--1.5.7_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/zstd/1.5.7_1: 32 files, 2.3MB
+==> Installing python@3.14
+==> Pouring python@3.14--3.14.4.arm64_tahoe.bottle.tar.gz
+==> Caveats
+Python is installed as
+  /opt/homebrew/bin/python3
+
+Unversioned symlinks `python`, `python-config`, `pip` etc. pointing to
+`python3`, `python3-config`, `pip3` etc., respectively, are installed into
+  /opt/homebrew/opt/python@3.14/libexec/bin
+
+`idle3.14` requires tkinter, which is available separately:
+  brew install python-tk@3.14
+
+See: https://docs.brew.sh/Homebrew-and-Python
+==> Summary
+🍺  /opt/homebrew/Cellar/python@3.14/3.14.4: 3,751 files, 75.3MB
+==> Running `brew cleanup python@3.14`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Caveats
+==> python@3.14
+Python is installed as
+  /opt/homebrew/bin/python3
+
+Unversioned symlinks `python`, `python-config`, `pip` etc. pointing to
+`python3`, `python3-config`, `pip3` etc., respectively, are installed into
+  /opt/homebrew/opt/python@3.14/libexec/bin
+
+`idle3.14` requires tkinter, which is available separately:
+  brew install python-tk@3.14
+
+See: https://docs.brew.sh/Homebrew-and-Python
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % python3 --version
+Python 3.9.6
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zprofile
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % source ~/.zprofile
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % python3 --version
+Python 3.14.4
+ireneuszszerszen@MacBook-Air-Ireneusz ~ % 
